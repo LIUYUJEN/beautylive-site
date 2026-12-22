@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeautyLive 隱私權政策 | Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --line: #e3e3e8;
+    --accent: #d6336c; --card: #faf7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111113; --text: #f2f2f4; --muted: #a1a1a8; --line: #2c2c31;
+            --accent: #ff7aa8; --card: #1a181b; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC",
+          "Microsoft JhengHei", "Segoe UI", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 8px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; }
+  p, ul { margin: 10px 0; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: 15px; margin: 0; }
+  .lang { font-size: 15px; margin-top: 10px; }
+  .summary {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 16px 20px; margin: 24px 0 0;
+  }
+  .summary p { margin: 0 0 6px; font-weight: 600; }
+  .summary ul { margin: 0; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 64px 0 40px; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 56px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>BeautyLive 隱私權政策</h1>
+  <p class="meta">生效日期：2026 年 12 月 22 日</p>
+  <p class="lang"><a href="#english">English version</a> · <a href="./">首頁</a> · <a href="support.html">支援</a></p>
+</header>
+
+<div class="summary">
+  <p>重點摘要</p>
+  <ul>
+    <li>我們不蒐集任何個人資料，也沒有自己的伺服器接收你的影像。</li>
+    <li>人臉偵測與美顏全部在你的手機上完成。</li>
+    <li>影像與聲音只會送到你自己填寫的直播伺服器。</li>
+    <li>App 沒有廣告，也沒有任何分析或追蹤工具。</li>
+  </ul>
+</div>
+
+<h2>1. 適用範圍</h2>
+<p>本政策說明 BeautyLive（以下稱「本 App」）如何處理你的資料。本 App 是一款在手機上即時美顏、並把畫面推送到使用者自有直播伺服器的工具。</p>
+
+<h2>2. 我們蒐集的資料</h2>
+<p>我們（本 App 的開發者）<strong>不蒐集、不儲存、也不接收</strong>任何可識別你身分的資料。本 App 不需要註冊帳號。</p>
+
+<h2>3. 相機與麥克風</h2>
+<p>本 App 需要相機與麥克風權限，用途只有一個：產生你要直播的畫面與聲音。</p>
+<ul>
+  <li>相機畫面在手機上即時處理後顯示在螢幕上；只有在你按下「開始直播」後才會傳送出去。</li>
+  <li>本 App 不會把影像或聲音錄下來存到手機，也不會存到我們的任何伺服器。</li>
+  <li>你可以隨時在 iOS「設定」中關閉這些權限；關閉後本 App 將無法使用。</li>
+</ul>
+
+<h2>4. 臉部資料</h2>
+<p>為了套用美顏、彩妝與貼紙，本 App 會在每一格畫面中找出臉部的位置與輪廓點；開啟背景功能時，還會分辨畫面中人物與背景的範圍。</p>
+<ul>
+  <li>這些運算完全在你的手機上進行。</li>
+  <li>計算結果只在當下那一格畫面使用，用完即丟，不會儲存。</li>
+  <li>本 App 不做人臉辨識，不會辨認你是誰，也不會建立或保存任何臉部特徵檔。</li>
+  <li>臉部資料不會傳送給我們或任何第三方。</li>
+</ul>
+
+<h2>5. 直播推流</h2>
+<p>當你開始直播時，美顏後的影像與聲音會透過 RTMP 傳送到<strong>你自己填寫的伺服器位址</strong>。</p>
+<ul>
+  <li>該伺服器由你或你選擇的服務商營運，不是我們的。資料到達後如何處理，請參考該服務商的隱私權政策。</li>
+  <li>如果你填寫的是未加密的 <code>rtmp://</code> 位址，傳輸過程不會加密；需要加密請使用 <code>rtmps://</code>。</li>
+</ul>
+
+<h2>6. 儲存在你手機上的資料</h2>
+<ul>
+  <li><strong>美顏設定與伺服器位址</strong>：存在本 App 的偏好設定中。</li>
+  <li><strong>串流金鑰</strong>：存在 iOS 鑰匙圈中。</li>
+</ul>
+<p>這些資料只留在你的裝置上，我們無法存取。刪除本 App 即可移除偏好設定；串流金鑰可在 App 的推流設定中清空。</p>
+
+<h2>7. 追蹤、廣告與第三方</h2>
+<p>本 App 不含廣告，不使用任何分析、追蹤或廣告 SDK，也不會跨 App 或網站追蹤你。App 內使用的開放原始碼元件（列於 App 的「第三方授權」頁）都只在裝置上運作，不會回傳資料。</p>
+
+<h2>8. 兒童隱私</h2>
+<p>本 App 並非針對兒童設計。由於我們不蒐集任何個人資料，也不會蒐集兒童的個人資料。</p>
+
+<h2>9. 你的權利</h2>
+<p>我們沒有保存任何關於你的資料，因此沒有可供查詢、更正或刪除的紀錄。所有資料都在你的裝置上，由你自己掌控。</p>
+
+<h2>10. 政策變更</h2>
+<p>如果本政策有所調整，我們會更新本頁面與上方的生效日期。若日後新增會蒐集資料的功能，會在該功能上線前更新本政策。</p>
+
+<h2>11. 聯絡我們</h2>
+<p>對本政策有任何疑問，請來信：<a href="mailto:iceliulovetanya@gmail.com">iceliulovetanya@gmail.com</a></p>
+
+<hr>
+
+<section id="english" lang="en">
+<h1>BeautyLive Privacy Policy</h1>
+<p class="meta">Effective date: December 22, 2026</p>
+
+<div class="summary">
+  <p>Summary</p>
+  <ul>
+    <li>We collect no personal data and operate no server that receives your video.</li>
+    <li>Face detection and all beauty effects run entirely on your phone.</li>
+    <li>Video and audio are sent only to the streaming server you enter yourself.</li>
+    <li>The app contains no ads and no analytics or tracking tools.</li>
+  </ul>
+</div>
+
+<h2>1. Scope</h2>
+<p>This policy explains how BeautyLive (“the app”) handles your data. The app applies real-time beauty effects on your phone and publishes the result to a streaming server that you provide.</p>
+
+<h2>2. Data we collect</h2>
+<p>We, the developer of the app, <strong>do not collect, store or receive</strong> any data that identifies you. The app does not require an account.</p>
+
+<h2>3. Camera and microphone</h2>
+<p>The app asks for camera and microphone access for one purpose: producing the video and audio you choose to stream.</p>
+<ul>
+  <li>Camera frames are processed on the phone and shown on screen. They are transmitted only after you tap “Start streaming”.</li>
+  <li>The app does not record video or audio to your phone or to any server of ours.</li>
+  <li>You can revoke these permissions at any time in iOS Settings; the app cannot work without them.</li>
+</ul>
+
+<h2>4. Face data</h2>
+<p>To apply beauty effects, makeup and stickers, the app locates the face and its contour points in each frame. When the background effect is on, it also separates the person from the background.</p>
+<ul>
+  <li>All of this is computed on your phone.</li>
+  <li>The results are used for the current frame only and then discarded. They are never stored.</li>
+  <li>The app does not perform face recognition, does not identify who you are, and does not create or keep any face template.</li>
+  <li>Face data is never sent to us or to any third party.</li>
+</ul>
+
+<h2>5. Streaming</h2>
+<p>When you start streaming, the processed video and audio are sent over RTMP to <strong>the server address you entered</strong>.</p>
+<ul>
+  <li>That server is run by you or by a provider you chose, not by us. Its handling of the stream is governed by that provider’s privacy policy.</li>
+  <li>If you enter an unencrypted <code>rtmp://</code> address, the stream is not encrypted in transit. Use <code>rtmps://</code> if you need encryption.</li>
+</ul>
+
+<h2>6. Data stored on your phone</h2>
+<ul>
+  <li><strong>Beauty settings and server address</strong>: kept in the app’s preferences.</li>
+  <li><strong>Stream key</strong>: kept in the iOS Keychain.</li>
+</ul>
+<p>This data stays on your device and we cannot access it. Deleting the app removes the preferences; the stream key can be cleared in the app’s streaming settings.</p>
+
+<h2>7. Tracking, advertising and third parties</h2>
+<p>The app shows no ads, includes no analytics, tracking or advertising SDKs, and does not track you across apps or websites. The open-source components it uses (listed on the in-app “Third-party licences” page) run on the device only and send no data back.</p>
+
+<h2>8. Children</h2>
+<p>The app is not directed at children. Because we collect no personal data, we do not collect personal data from children.</p>
+
+<h2>9. Your rights</h2>
+<p>We hold no data about you, so there is no record to access, correct or delete. Everything stays on your device, under your control.</p>
+
+<h2>10. Changes</h2>
+<p>If this policy changes, we will update this page and the effective date above. If a future feature collects data, the policy will be updated before that feature is released.</p>
+
+<h2>11. Contact</h2>
+<p>Questions about this policy: <a href="mailto:iceliulovetanya@gmail.com">iceliulovetanya@gmail.com</a></p>
+</section>
+
+<footer>© 2026 BeautyLive</footer>
+
+</main>
+</body>
+</html>
