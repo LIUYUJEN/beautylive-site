@@ -46,14 +46,15 @@
 
 <header>
   <h1>Meilicast 隱私權政策</h1>
-  <p class="meta">生效日期：2026 年 12 月 27 日</p>
+  <p class="meta">生效日期：2026 年 12 月 28 日</p>
   <p class="lang"><a href="#english">English version</a> · <a href="./">首頁</a> · <a href="support.html">支援</a></p>
 </header>
 
 <div class="summary">
   <p>重點摘要</p>
   <ul>
-    <li>App 不會蒐集你的個人資料，我們也不會保存你的直播影像或聲音。</li>
+    <li>我們不會保存你的直播影像或聲音，App 也不需要註冊帳號。</li>
+    <li>使用我們伺服器的留言功能時，留言會保存 7 天，之後自動刪除。</li>
     <li>人臉偵測與美顏全部在你的手機上完成。</li>
     <li>影像與聲音只會送到你確認過的直播伺服器。</li>
     <li>App 沒有廣告，也沒有任何分析或追蹤工具。</li>
@@ -64,7 +65,7 @@
 <p>本政策說明 Meilicast（以下稱「本 App」）如何處理你的資料。本 App 是一款在手機上即時美顏、並把畫面推送到使用者所選直播伺服器的工具。本政策只適用於本 App；你選擇的直播平台與服務適用各自的隱私權政策。</p>
 
 <h2>2. 我們蒐集的資料</h2>
-<p>本 App <strong>不會蒐集</strong>你的個人資料，也不需要註冊帳號。只有當你選擇推流到我們經營的伺服器時，我們的伺服器才會收到你的直播，處理方式見第 5 節。</p>
+<p>本 App 不需要註冊帳號，美顏功能也不會蒐集任何資料。只有當你使用我們經營的伺服器時，我們才會收到資料：你的直播（見第 5 節），以及留言功能的資料（見第 6 節）。</p>
 
 <h2>3. 相機與麥克風</h2>
 <p>本 App 需要相機與麥克風權限，用途只有一個：產生你要直播的畫面與聲音。</p>
@@ -91,38 +92,50 @@
   <li>如果你填寫的是未加密的 <code>rtmp://</code> 位址，傳輸過程不會加密；需要加密請使用 <code>rtmps://</code>。</li>
 </ul>
 
-<h2>6. 儲存在你手機上的資料</h2>
+<h2>6. 直播留言</h2>
+<p>如果你的 QR code 或連結附有留言功能，App 會連線到連結中的留言伺服器，顯示觀眾的留言，並送出你的回覆。以下說明我們經營的留言伺服器如何處理資料；其他伺服器請參考該服務商的政策。</p>
+<ul>
+  <li><strong>我們處理的資料：</strong>留言內容與時間、直播主名稱與回覆，以及觀眾所屬網站提供的會員編號、暱稱與頭像網址。如果該網站提供送禮，還有送禮紀錄：送禮的會員、直播主、禮物、數量與點數。我們不處理付款，點數由該網站自行定義與管理。我們不會取得觀眾的 Email、電話或密碼。</li>
+  <li><strong>用途：</strong>顯示留言、防止洗版，以及處理檢舉與禁言。不會用於廣告或分析。</li>
+  <li><strong>誰看得到：</strong>留言、暱稱與頭像會顯示給同一個直播間的所有人。提供該直播間的網站經營者可以查看、刪除留言並處理檢舉。</li>
+  <li><strong>保存多久：</strong>留言 7 天後自動刪除；檢舉紀錄（包含被檢舉的內容）30 天後刪除；禁言名單保存到解除為止；場次的人數與留言數等統計最長保存 400 天，不含個人資料；送禮紀錄最長保存 400 天，供網站對帳。</li>
+  <li><strong>頭像：</strong>由觀眾所屬網站提供，你的手機會直接向該網站下載，該網站會收到你的 IP 位址。</li>
+  <li>違規內容的處理方式見<a href="terms.html">使用規範</a>。</li>
+</ul>
+
+<h2>7. 儲存在你手機上的資料</h2>
 <ul>
   <li><strong>美顏設定與伺服器位址</strong>：存在本 App 的偏好設定中。</li>
-  <li><strong>串流金鑰</strong>：iPhone 存在 iOS 鑰匙圈；Android 以系統金鑰庫（Android Keystore）加密後存在本 App 內。</li>
+  <li><strong>串流金鑰與留言連結</strong>：iPhone 存在 iOS 鑰匙圈；Android 以系統金鑰庫（Android Keystore）加密後存在本 App 內。</li>
 </ul>
 <p>這些資料只留在你的裝置上，我們無法存取。刪除本 App 即可移除偏好設定，Android 也會一併移除串流金鑰；iPhone 的串流金鑰可在 App 的推流設定中清空。</p>
 
-<h2>7. 追蹤、廣告與第三方</h2>
-<p>本 App 不含廣告，不使用任何分析、追蹤或廣告 SDK，也不會跨 App 或網站追蹤你。App 內使用的開放原始碼元件（列於 App 的「第三方授權」頁）都只在裝置上運作，不會回傳資料。</p>
+<h2>8. 追蹤、廣告與第三方</h2>
+<p>本 App 不含廣告，不使用任何分析、追蹤或廣告 SDK，也不會跨 App 或網站追蹤你。App 內使用的開放原始碼元件（列於 App 的「第三方授權」頁）都只在裝置上運作，不會把資料傳給元件的作者。</p>
 
-<h2>8. 兒童隱私</h2>
-<p>本 App 並非針對兒童設計。本 App 不會蒐集個人資料，包括兒童的個人資料。</p>
+<h2>9. 兒童隱私</h2>
+<p>本 App 並非針對兒童設計，我們也不會在知情的情況下蒐集兒童的個人資料。如果你發現有兒童留下個人資料，請聯絡我們，我們會刪除。</p>
 
-<h2>9. 你的權利</h2>
-<p>我們沒有透過本 App 保存任何關於你的資料，因此沒有可供查詢、更正或刪除的紀錄。App 的設定都在你的裝置上，由你自己掌控。如果你對推流到我們伺服器的直播有疑問，請用下方的方式聯絡我們。</p>
+<h2>10. 你的權利</h2>
+<p>App 的設定都在你的裝置上，由你自己掌控。想查詢、更正或刪除我們伺服器上的留言資料，請聯絡提供直播間的網站，或直接來信給我們，並附上直播間名稱、暱稱與大約時間。如果你對推流到我們伺服器的直播有疑問，請用下方的方式聯絡我們。</p>
 
-<h2>10. 政策變更</h2>
+<h2>11. 政策變更</h2>
 <p>如果本政策有所調整，我們會更新本頁面與上方的生效日期。若日後新增會蒐集資料的功能，會在該功能上線前更新本政策。</p>
 
-<h2>11. 聯絡我們</h2>
+<h2>12. 聯絡我們</h2>
 <p>對本政策有任何疑問，請來信：<a href="mailto:iceliulovetanya@gmail.com">iceliulovetanya@gmail.com</a></p>
 
 <hr>
 
 <section id="english" lang="en">
 <h1>Meilicast Privacy Policy</h1>
-<p class="meta">Effective date: December 27, 2026</p>
+<p class="meta">Effective date: December 28, 2026</p>
 
 <div class="summary">
   <p>Summary</p>
   <ul>
-    <li>The app does not collect your personal data, and we do not keep the video or audio of your streams.</li>
+    <li>We do not keep the video or audio of your streams, and the app does not require an account.</li>
+    <li>If you use live comments on our servers, comments are kept for 7 days and then deleted automatically.</li>
     <li>Face detection and all beauty effects run entirely on your phone.</li>
     <li>Video and audio are sent only to the streaming server you have confirmed.</li>
     <li>The app contains no ads and no analytics or tracking tools.</li>
@@ -133,7 +146,7 @@
 <p>This policy explains how Meilicast (“the app”) handles your data. The app applies real-time beauty effects on your phone and publishes the result to a streaming server that you choose. This policy covers the app only. The streaming platforms and services you choose have their own privacy policies.</p>
 
 <h2>2. Data we collect</h2>
-<p>The app <strong>does not collect</strong> your personal data and does not require an account. Our servers receive your stream only if you choose to stream to a server we operate; section 5 explains how it is handled.</p>
+<p>The app does not require an account, and its beauty features collect nothing. We receive data only when you use servers we operate: your stream (section 5) and the data of live comments (section 6).</p>
 
 <h2>3. Camera and microphone</h2>
 <p>The app asks for camera and microphone access for one purpose: producing the video and audio you choose to stream.</p>
@@ -160,26 +173,37 @@
   <li>If you enter an unencrypted <code>rtmp://</code> address, the stream is not encrypted in transit. Use <code>rtmps://</code> if you need encryption.</li>
 </ul>
 
-<h2>6. Data stored on your phone</h2>
+<h2>6. Live comments</h2>
+<p>If your QR code or link includes comments, the app connects to the comment server named in the link, shows viewers’ comments and sends your replies. This section covers the comment servers we operate; for other servers, see that provider’s policy.</p>
+<ul>
+  <li><strong>What we process:</strong> the text and time of comments, the streamer’s name and replies, and the member number, display name and picture address supplied by the website the viewer belongs to. If that website offers gifts, also the gift records: the member, the streamer, the gift, the number and the points. We do not handle payments; the website defines and manages its points. We do not receive viewers’ email addresses, phone numbers or passwords.</li>
+  <li><strong>Why:</strong> to show comments, prevent spam, and handle reports and mutes. Never for advertising or analytics.</li>
+  <li><strong>Who can see it:</strong> comments, names and pictures are visible to everyone in the same live room. The operator of the website that provides the room can view and delete comments and handle reports.</li>
+  <li><strong>How long:</strong> comments are deleted automatically after 7 days; reports, including the reported text, after 30 days; mutes are kept until they are lifted; per-broadcast totals such as viewer and comment counts are kept for up to 400 days and contain no personal data; gift records are kept for up to 400 days so that the website can check its accounts.</li>
+  <li><strong>Pictures:</strong> your phone downloads them directly from the viewer’s website, which therefore receives your IP address.</li>
+  <li>See the <a href="terms.html#english">Terms of Use</a> for how violations are handled.</li>
+</ul>
+
+<h2>7. Data stored on your phone</h2>
 <ul>
   <li><strong>Beauty settings and server address</strong>: kept in the app’s preferences.</li>
-  <li><strong>Stream key</strong>: kept in the iOS Keychain on iPhone; on Android, encrypted with the Android Keystore and kept inside the app.</li>
+  <li><strong>Stream key and comment link</strong>: kept in the iOS Keychain on iPhone; on Android, encrypted with the Android Keystore and kept inside the app.</li>
 </ul>
 <p>This data stays on your device and we cannot access it. Deleting the app removes the preferences and, on Android, the stream key; on iPhone the stream key can be cleared in the app’s streaming settings.</p>
 
-<h2>7. Tracking, advertising and third parties</h2>
-<p>The app shows no ads, includes no analytics, tracking or advertising SDKs, and does not track you across apps or websites. The open-source components it uses (listed on the in-app “Third-party licences” page) run on the device only and send no data back.</p>
+<h2>8. Tracking, advertising and third parties</h2>
+<p>The app shows no ads, includes no analytics, tracking or advertising SDKs, and does not track you across apps or websites. The open-source components it uses (listed on the in-app “Third-party licences” page) run on the device only and send nothing to their authors.</p>
 
-<h2>8. Children</h2>
-<p>The app is not directed at children. The app does not collect personal data, including from children.</p>
+<h2>9. Children</h2>
+<p>The app is not directed at children, and we do not knowingly collect personal data from children. If you find that a child has posted personal data, contact us and we will delete it.</p>
 
-<h2>9. Your rights</h2>
-<p>We hold no data about you obtained through the app, so there is no record to access, correct or delete. The app’s settings stay on your device, under your control. If you have questions about a stream sent to our servers, please contact us as described below.</p>
+<h2>10. Your rights</h2>
+<p>The app’s settings stay on your device, under your control. To access, correct or delete comment data on our servers, contact the website that provides the live room, or write to us with the room name, your display name and the approximate time. If you have questions about a stream sent to our servers, please contact us as described below.</p>
 
-<h2>10. Changes</h2>
+<h2>11. Changes</h2>
 <p>If this policy changes, we will update this page and the effective date above. If a future feature collects data, the policy will be updated before that feature is released.</p>
 
-<h2>11. Contact</h2>
+<h2>12. Contact</h2>
 <p>Questions about this policy: <a href="mailto:iceliulovetanya@gmail.com">iceliulovetanya@gmail.com</a></p>
 </section>
 
